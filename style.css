@@ -1,0 +1,21 @@
+:root{--bg:#fff;--fg:#1e1b4b;--soft:#55527a;--line:#dddcf0;--accent:#4f46e5;--three:#b9661a}
+@media(prefers-color-scheme:dark){:root{--bg:#0f121c;--fg:#f1f1fb;--soft:#b3b2cd;--line:#2c2f45;--accent:#a5a0ff;--three:#f3b562}}
+*{box-sizing:border-box}html{color-scheme:light dark}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header,main,footer{max-width:1000px;margin:auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;gap:12px;align-items:center;color:inherit;text-decoration:none;font-size:21px;letter-spacing:-.02em}
+.brand img{border-radius:9px}.brand i{font-style:normal;color:var(--three)}
+h1,h2{line-height:1.2;text-wrap:balance}
+h1{font-family:Georgia,"Noto Serif",serif;font-size:clamp(34px,6vw,54px);margin:0 0 18px}
+.hero{padding:48px 0 56px;max-width:660px}.hero p{font-size:20px;color:var(--soft);margin:0}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+figure{margin:0}.shots img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:18px}
+figcaption{padding-top:14px;color:var(--soft)}figcaption b{display:block;color:var(--fg)}
+.note{max-width:660px;padding:56px 0 24px}.note h2{font-size:24px;margin:0 0 8px}.note p{margin:0 0 12px}
+.doc{max-width:720px;margin:0;padding-top:24px}.doc h1{font-size:clamp(30px,5vw,42px)}.doc h2{font-size:21px;margin:36px 0 8px}
+.doc p,.doc ul{margin:0 0 12px}.doc ul{padding-left:22px}.date{color:var(--soft)}
+footer{margin-top:48px;border-top:1px solid var(--line);padding-top:20px;padding-bottom:36px;display:flex;flex-wrap:wrap;gap:6px 24px;color:var(--soft);font-size:15px}
+a{overflow-wrap:anywhere}
+@media(max-width:640px){.shots{grid-template-columns:minmax(0,300px);justify-content:center;gap:36px}.hero{padding:24px 0 40px}}
