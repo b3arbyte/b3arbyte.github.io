@@ -98,4 +98,4 @@ main{display:block}
 /* Yazı ve görüntü kalitesi */
 .intro h1,.app-top h1{text-wrap:balance}
 .about>p,.features p{text-wrap:pretty}
-img{content-visibility:auto}
+
